@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fraction Mosaic Register — exact equal-whole comparison</title>
+<meta name="description" content="Compare exact fractions as equal-whole tile mosaics and common denominators.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/fraction-mosaic-register/">
+<link rel="stylesheet" href="./style.css"><link rel="icon" href="./art/register.svg"></head>
+<body><a class="skip" href="#bench">Skip to fraction bench</a>
+<header><span>FRACTION / MOSAIC REGISTER</span><span>GEOMETRY STUDIES · PLATE 12</span></header>
+<main><section class="intro"><div><p class="label">SAME WHOLE, DIFFERENT PARTITIONS</p>
+<h1>Equal space.<br>Different pieces.</h1>
+<p>Partition two equally long wholes, fill a number of parts and compare the exact fractions. The common partition reveals equivalence, while the arithmetic records reduction and ordering.</p></div>
+<img src="./art/register.svg" alt="Original geometric tile pattern illustration" width="180" height="120"></section>
+<div class="bench" id="bench"><section class="plate"><p class="label">APPLIED / ORIGINAL PARTITIONS</p>
+<div class="bars"><p id="label-a"></p><svg id="a-tiles" viewBox="0 0 660 50" role="img" aria-label="Applied first fraction"></svg>
+<p id="label-b"></p><svg id="b-tiles" viewBox="0 0 660 50" role="img" aria-label="Applied second fraction"></svg></div>
+<p id="applied-receipt" class="receipt"></p>
+<p class="label">APPLIED / COMMON PARTITION</p>
+<div class="bars"><p id="common-a"></p><svg id="common-a-tiles" viewBox="0 0 660 50" role="img" aria-label="First fraction common units"></svg>
+<p id="common-b"></p><svg id="common-b-tiles" viewBox="0 0 660 50" role="img" aria-label="Second fraction common units"></svg></div>
+<p id="cross-receipt"></p>
+<p class="label">DRAFT / ORIGINAL PARTITIONS</p>
+<div class="bars"><svg id="draft-a-tiles" viewBox="0 0 660 50" role="img" aria-label="Draft first fraction"></svg>
+<svg id="draft-b-tiles" viewBox="0 0 660 50" role="img" aria-label="Draft second fraction"></svg></div>
+<p id="draft-receipt" class="receipt draft"></p></section>
+<aside><p class="label">FRACTION CONTROL / DRAFT</p>
+<h2>Whole A</h2><label for="a">Filled parts (numerator)</label><input id="a" type="number" min="0" max="2" step="1" value="1">
+<label for="b">Total parts (denominator)</label><input id="b" type="number" min="2" max="12" step="1" value="2">
+<h2>Whole B</h2><label for="c">Filled parts (numerator)</label><input id="c" type="number" min="0" max="4" step="1" value="2">
+<label for="d">Total parts (denominator)</label><input id="d" type="number" min="2" max="12" step="1" value="4">
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p>
+<h2>Study presets</h2><div class="presets" id="presets"></div>
+<p>Denominators range from 2 to 12. Changing a denominator clamps its numerator to the new maximum. Invalid typed values do not apply. Both visual wholes always have exactly the same total width.</p>
+</aside></div>
+<section class="notes"><h2>Read the comparison</h2><p>Reference: <a href="https://www.thecorestandards.org/Math/Content/4/NF/">Common Core fraction equivalence and ordering</a>, broad educational context. The display uses independently authored examples and exact integer arithmetic, not a complete curriculum or assessment.</p></section>
+</main><footer>Independent arithmetic education · equal-whole fractions · no stored input</footer><script type="module" src="./app.mjs"></script></body></html>
