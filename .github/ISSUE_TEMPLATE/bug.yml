@@ -1,0 +1,16 @@
+name: Fraction comparison or layout discrepancy
+description: Report exact arithmetic or tile behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: pair
+    attributes:
+      label: Numerator and denominator pairs and draft or applied state
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: Expected and observed tile counts or receipt, browser and viewport
+    validations:
+      required: true
