@@ -1,0 +1,3 @@
+# Accessibility
+
+Native numeric inputs and buttons work with keyboard/touch. Visible labels distinguish numerator/denominator and A/B. The applied and draft receipts identify exact fractions, relation, reduced and common forms; cross-products and individual common tile counts provide textual equivalence to visual diagrams. All SVG views have accessible roles and labels. Invalid values show a clear status and disable Apply without hiding applied results. Layout uses responsive zero-minimum grid tracks, consistent equal-width SVG strips and wrapping receipts. No animation, flashing, remote fonts or audio. Hosted browser tests represent narrow and wide viewports and reduced motion; no formal WCAG certification.
